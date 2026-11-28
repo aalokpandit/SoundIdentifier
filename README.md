@@ -38,14 +38,14 @@ SoundIdentifier/
 
 ## Tech Stack (Verified in `sound-identifier-web/`)
 
-- **Framework:** Next.js `16.1.6` (App Router, `reactCompiler: true` with `babel-plugin-react-compiler` `1.0.0`), React `19.2.3`, TypeScript `^5`
+- **Framework:** Next.js `16.4.6` (`^16.4.5` in `package.json`, App Router, `reactCompiler: true` with `babel-plugin-react-compiler` `1.0.0`), React `19.2.3`, TypeScript `^5`
 - **Styling:** Tailwind CSS `^4` (`@tailwindcss/postcss`, CSS-first `@import "tailwindcss";` and `@theme inline` in `app/globals.css`)
 - **AI & Tooling:** `@google/generative-ai` `^0.24.1`, `dotenv` `^17.3.1` (used only by `test-models.js`), ESLint `^9`
 
 ## Setup & Commands
 
 ### Prerequisites
-- Node.js `>= 20.9.0` (required by Next.js `16.1.6`) and `npm`
+- Node.js `>= 20.9.0` (required by Next.js `16.x`) and `npm`
 - A Google AI (Gemini) API key from [Google AI Studio](https://aistudio.google.com/)
 
 ### Local Setup
